@@ -19,6 +19,7 @@ public class LoginTest extends BaseTest{
 		page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Login")).click();
 		page.navigate("https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index");
 		page.getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("Admin")).click();
+		
         //assertThat(page.getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("Recruitment"))).isVisible();
         //assertThat(page.getByLabel("Sidepanel").getByRole(AriaRole.LIST)).containsText("PIM");
 	}
